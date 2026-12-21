@@ -34,7 +34,7 @@ Designed with a warm, minimal and elegant visual identity, SOLE makes discoverin
 <p align="center">
   <img src="![meal_recipe_details.png](screenshots/meal_recipe_details.png)" width="240" alt="Recipe Details Screen">
   &nbsp;&nbsp;&nbsp;
-  <img src="![meal_recipe_youtube.png](screenshots/meal_recipe_youtube.png)" width="240" alt="Recipe Instructions Screen">
+  <img src="screenshots/meal_recipe_youtube.png" width="240" alt="Recipe Instructions Screen">
 </p>
 
 <p align="center">
