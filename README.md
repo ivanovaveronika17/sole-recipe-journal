@@ -14,11 +14,11 @@ Designed with a warm, minimal and elegant visual identity, SOLE makes discoverin
 <br>
 
 <p align="center">
-  <img src="![home_page.png](screenshots/home_page.png)" width="240" alt="SOLE Home Screen">
+  <img src="screenshots/home_page.png" width="240" alt="SOLE Home Screen">
   &nbsp;&nbsp;&nbsp;
-  <img src="![categories.png](screenshots/categories.png)" width="240" alt="SOLE Categories Screen">
+  <img src="screenshots/categories.png" width="240" alt="SOLE Categories Screen">
   &nbsp;&nbsp;&nbsp;
-  <img src="![search_view.png](screenshots/search_view.png)" width="240" alt="SOLE Search Screen">
+  <img src="screenshots/search_view.png" width="240" alt="SOLE Search Screen">
 </p>
 
 <p align="center">
@@ -32,7 +32,7 @@ Designed with a warm, minimal and elegant visual identity, SOLE makes discoverin
 <br>
 
 <p align="center">
-  <img src="![meal_recipe_details.png](screenshots/meal_recipe_details.png)" width="240" alt="Recipe Details Screen">
+  <img src="screenshots/meal_recipe_details.png" width="240" alt="Recipe Details Screen">
   &nbsp;&nbsp;&nbsp;
   <img src="screenshots/meal_recipe_youtube.png" width="240" alt="Recipe Instructions Screen">
 </p>
