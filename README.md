@@ -4,22 +4,47 @@ SOLE is a recipe discovery application built with Flutter. It allows users to ex
 
 Designed with a warm, minimal and elegant visual identity, SOLE makes discovering your next favorite meal a simple and enjoyable experience.
 
-## Screenshots
 
-### Home Screen
-![SOLE Home Screen](screenshots/home_page.png)
+<h2 align="center">Screenshots</h2>
 
-### Categories
-![Categories](screenshots/categories.png)
+<p align="center">
+  <em>A closer look at the SOLE experience.</em>
+</p>
 
-### Search
-![Search](screenshots/search_view.png)
+<br>
 
-### Recipe Details
-![Recipe Details](screenshots/meal_recipe_details.png)
+<p align="center">
+  <img src="![home_page.png](screenshots/home_page.png)" width="240" alt="SOLE Home Screen">
+  &nbsp;&nbsp;&nbsp;
+  <img src="![categories.png](screenshots/categories.png)" width="240" alt="SOLE Categories Screen">
+  &nbsp;&nbsp;&nbsp;
+  <img src="![search_view.png](screenshots/search_view.png)" width="240" alt="SOLE Search Screen">
+</p>
 
-### Cooking Instructions
-![Cooking Instructions](screenshots/meals_from_category.png)
+<p align="center">
+  <strong>Home</strong>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <strong>Categories</strong>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <strong>Search</strong>
+</p>
+
+<br>
+
+<p align="center">
+  <img src="![meal_recipe_details.png](screenshots/meal_recipe_details.png)" width="240" alt="Recipe Details Screen">
+  &nbsp;&nbsp;&nbsp;
+  <img src="![meal_recipe_youtube.png](screenshots/meal_recipe_youtube.png)" width="240" alt="Recipe Instructions Screen">
+</p>
+
+<p align="center">
+  <strong>Recipe Details</strong>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <strong>Instructions</strong>
+</p>
+
+<br>
+
 
 ## Features
 
